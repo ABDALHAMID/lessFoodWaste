@@ -1,0 +1,9 @@
+dish,normal_prob,friday_prob,is_hot
+Tajine Poulet Citron,0.2,0.1,1
+Bœuf Bourguignon,0.15,0.05,1
+Couscous Royal,0.1,0.45,1
+Ratatouille,0.1,0.1,1
+Harira,0.15,0.05,1
+Quiche Lorraine,0.1,0.1,0
+Salade Marocaine,0.1,0.05,0
+Entrecôte Grillée,0.1,0.1,1
